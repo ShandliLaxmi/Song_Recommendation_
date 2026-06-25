@@ -1,0 +1,48 @@
+/*
+ * Song Recommender — Spotify-inspired stylesheet
+ * Loaded optionally; all critical styles are inlined in app.py
+ */
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #121212; }
+::-webkit-scrollbar-thumb { background: #535353; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #1DB954; }
+
+/* Streamlit selectbox dropdown options */
+[data-baseweb="option"] {
+    background: #181818 !important;
+    color: #e8e8e8 !important;
+}
+[data-baseweb="option"]:hover {
+    background: #282828 !important;
+    color: #1DB954 !important;
+}
+
+/* Metric cards */
+[data-testid="metric-container"] {
+    background: #181818;
+    border: 1px solid #282828;
+    border-radius: 10px;
+    padding: 1rem;
+}
+[data-testid="stMetricValue"] { color: #1DB954 !important; }
+
+/* Download button */
+[data-testid="stDownloadButton"] > button {
+    background: transparent !important;
+    border: 1px solid #282828 !important;
+    color: #b3b3b3 !important;
+    border-radius: 50px !important;
+    font-size: 0.85rem !important;
+    width: 100% !important;
+    margin-top: 0.5rem !important;
+}
+[data-testid="stDownloadButton"] > button:hover {
+    border-color: #1DB954 !important;
+    color: #1DB954 !important;
+    background: rgba(29,185,84,0.05) !important;
+}
+
+/* Spinner text */
+[data-testid="stSpinner"] p { color: #b3b3b3; }
